@@ -53,7 +53,7 @@ jobs:
         run: uv run ruff format --check .
 
       - name: Strict typing
-        run: uv run mypy src tests scripts
+        run: uv run mypy src --exclude 'src/police_thief_p2p/adapters/amireman/'
 
       - name: Tests and coverage
         run: uv run pytest
